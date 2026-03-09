@@ -51,6 +51,39 @@ sections:
           - pl-16
           - pb-16
           - pr-16
+  - type: ProductCarouselSection
+    title: Our Featured Products
+    subtitle: Discover our curated collection of premium beauty essentials
+    products:
+      - name: Radiant Glow Serum
+        price: "\u20B9999"
+        badge: Bestseller
+      - name: Velvet Matte Lipstick
+        price: "\u20B9599"
+        badge: New
+      - name: Rose Petal Face Wash
+        price: "\u20B9449"
+      - name: Luxury Night Cream
+        price: "\u20B91,299"
+        badge: Premium
+      - name: Hydrating Face Mist
+        price: "\u20B9399"
+      - name: Gold Shimmer Highlighter
+        price: "\u20B9749"
+        badge: Trending
+      - name: Vitamin C Moisturizer
+        price: "\u20B9899"
+      - name: Herbal Hair Oil
+        price: "\u20B9549"
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-16
+          - pl-16
+          - pb-16
+          - pr-16
+        justifyContent: center
   - type: FeaturedItemsSection
     title:
       text: Key Benefits
